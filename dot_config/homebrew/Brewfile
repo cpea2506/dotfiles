@@ -88,6 +88,8 @@ cask "rio"
 cask "rustdesk"
 # Team communication and collaboration software
 cask "slack"
+# Mesh VPN based on WireGuard
+cask "tailscale-app"
 # Zero trust network access platform
 cask "twingate"
 mas "Refined GitHub", id: 1519867270
