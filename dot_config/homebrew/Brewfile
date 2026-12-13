@@ -63,10 +63,6 @@ brew "node"
 brew "ripgrep"
 # AI coding agent, built for the terminal
 brew "opencode"
-# Powerful, clean, object-oriented scripting language
-brew "ruby"
-# Autoformat shell script source code
-brew "shfmt"
 # Cross-shell prompt for astronauts
 brew "starship"
 # Opinionated Lua code formatter
@@ -75,8 +71,6 @@ brew "stylua"
 brew "topgrade"
 # Parser generator tool
 brew "tree-sitter-cli"
-# Generate your Xcode project from a spec file and your folder structure
-brew "xcodegen"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
 # Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.
