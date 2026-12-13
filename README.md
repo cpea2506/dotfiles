@@ -10,7 +10,6 @@ sh -c "$(curl -fsLS get.chezmoi.io)" -- init --apply cpea2506
 
 ### Related
 
-- [Brewfile](https://github.com/cpea2506/Brewfile)
 - [Liga SFMono Nerd Font](https://github.com/cpea2506/LigaSFMonoNerdFont)
 - [Neovim](https://github.com/cpea2506/nvim)
 
