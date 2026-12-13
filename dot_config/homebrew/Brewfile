@@ -1,5 +1,3 @@
-tap "homebrew/cask"
-tap "homebrew/core"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Generic-purpose lossless compression algorithm by Google
