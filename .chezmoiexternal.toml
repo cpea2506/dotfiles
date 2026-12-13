@@ -2,3 +2,10 @@
 type = "git-repo"
 url = "https://github.com/cpea2506/nvim.git"
 refreshPeriod = "168h"
+
+[liga_sf_mono]
+type = "archive"
+url = {{ gitHubLatestReleaseAssetURL "cpea2506/LigaSFMonoNerdFont" "LigaSFMonoNerdFont.zip" | quote }}
+include = ["*.otf"]
+targetPath = "Library/Fonts"
+refreshPeriod = "168h"
