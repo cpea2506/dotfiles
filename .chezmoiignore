@@ -2,3 +2,6 @@ README.md
 
 # general
 **/.DS_Store
+
+# fish rewrites this file constantly
+.config/fish/fish_variables

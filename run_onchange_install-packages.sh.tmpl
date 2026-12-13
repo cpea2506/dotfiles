@@ -1,0 +1,15 @@
+#!/bin/sh
+# Brewfile hash {{ include "dot_config/homebrew/Brewfile" | sha256sum }}
+
+if ! command -v brew >/dev/null 2>&1; then
+    printf "Installing Brew\n"
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+fi
+
+printf "\nInstalling Brewfile and Packages\n"
+brew bundle install --global
+
+if ! command -v rustup >/dev/null 2>&1; then
+    printf "\nInstalling Rustup and Cargo\n"
+    curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
+fi
