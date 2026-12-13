@@ -1,7 +1,7 @@
 [misc]
 assume_yes = true
 pre_sudo = true
-disable = ["system"]
+disable = ["system", "node", "pip3", "tailscale", "claude_code"]
 ask_retry = false
 display_time = true
 cleanup = true
