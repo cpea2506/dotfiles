@@ -2,8 +2,6 @@
 brew "bat"
 # Generic-purpose lossless compression algorithm by Google
 brew "brotli"
-# Incredibly fast JavaScript runtime, bundler, test runner, and package manager
-brew "bun"
 # Asynchronous DNS library
 brew "c-ares"
 # Manage your dotfiles across multiple diverse machines, securely
@@ -36,12 +34,8 @@ brew "git-delta"
 brew "git-lfs"
 # Simple terminal UI for git commands
 brew "lazygit"
-# International domain name library (IDNA2008, Punycode and TR46)
-brew "libidn2"
 # HTTP/2 C Library
 brew "libnghttp2"
-# Powerful, lightweight programming language
-brew "lua"
 # Just-In-Time Compiler (JIT) for the Lua programming language
 brew "luajit"
 # Bare libuv bindings for lua
