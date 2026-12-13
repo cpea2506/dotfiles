@@ -2,7 +2,6 @@ tap "buo/cask-upgrade", trusted: true
 tap "homebrew/cask"
 tap "homebrew/core"
 tap "oven-sh/bun", trusted: true
-tap "tw93/tap", trusted: true
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Generic-purpose lossless compression algorithm by Google
