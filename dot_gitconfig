@@ -5,8 +5,6 @@
     email = cpea2506@gmail.com
 [init]
     defaultBranch = main
-[includeIf "gitdir:~/Developer/Works/"]
-    path = ~/Developer/Works/.gitconfig
 [core]
     excludesfile = ~/.globalgitignore
     editor = nvim
