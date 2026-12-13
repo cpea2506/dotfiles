@@ -1,11 +1,11 @@
-tap "buo/cask-upgrade", trusted: true
 tap "homebrew/cask"
 tap "homebrew/core"
-tap "oven-sh/bun", trusted: true
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Generic-purpose lossless compression algorithm by Google
 brew "brotli"
+# Incredibly fast JavaScript runtime, bundler, test runner, and package manager
+brew "bun"
 # Asynchronous DNS library
 brew "c-ares"
 # Manage your dotfiles across multiple diverse machines, securely
@@ -74,8 +74,6 @@ brew "topgrade"
 brew "tree-sitter-cli"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
-# Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.
-brew "oven-sh/bun/bun", trusted: true
 # Terminal-based AI coding assistant
 cask "claude-code"
 # Voice and text chat software
